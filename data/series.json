@@ -1,0 +1,267 @@
+{
+  "points": [
+    {
+      "ts": "2026-12-11T10:58:53.881058Z",
+      "shares": {
+        "ai-agents": 1.3101,
+        "memecoins": 13.3138,
+        "defi": 21.8378,
+        "liquid-staking": 3.0146,
+        "depin": 2.7932,
+        "rwa-payments": 11.4756,
+        "gaming": 4.6745,
+        "prediction": 0.0,
+        "infra-oracles": 12.1293,
+        "launchpad-infra": 2.95,
+        "unclassified": 26.5011
+      },
+      "scores": {
+        "ai-agents": 18.0504,
+        "memecoins": 62.3485,
+        "defi": 52.9624,
+        "liquid-staking": 19.3134,
+        "depin": 30.0774,
+        "rwa-payments": 37.0655,
+        "gaming": 51.1352,
+        "infra-oracles": 40.6477,
+        "launchpad-infra": 18.4714,
+        "unclassified": 61.0706
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:00:23.558175Z",
+      "shares": {
+        "ai-agents": 1.3101,
+        "memecoins": 13.3138,
+        "defi": 21.8378,
+        "liquid-staking": 3.0146,
+        "depin": 2.7932,
+        "rwa-payments": 11.4756,
+        "gaming": 4.6745,
+        "prediction": 0.0,
+        "infra-oracles": 12.1293,
+        "launchpad-infra": 2.95,
+        "unclassified": 26.5011
+      },
+      "scores": {
+        "ai-agents": 18.0504,
+        "memecoins": 62.3485,
+        "defi": 52.9624,
+        "liquid-staking": 19.3134,
+        "depin": 30.0774,
+        "rwa-payments": 37.0655,
+        "gaming": 51.1352,
+        "infra-oracles": 40.6477,
+        "launchpad-infra": 18.4714,
+        "unclassified": 61.0706
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:08:13.505007Z",
+      "shares": {
+        "ai-agents": 1.4201,
+        "memecoins": 13.1219,
+        "defi": 22.2523,
+        "liquid-staking": 3.0431,
+        "depin": 2.8308,
+        "rwa-payments": 11.4591,
+        "gaming": 4.7914,
+        "prediction": 0.0,
+        "infra-oracles": 11.9521,
+        "launchpad-infra": 2.8721,
+        "unclassified": 26.2571
+      },
+      "scores": {
+        "ai-agents": 28.8627,
+        "memecoins": 62.3381,
+        "defi": 55.3867,
+        "liquid-staking": 24.6145,
+        "depin": 31.0925,
+        "rwa-payments": 35.6646,
+        "gaming": 53.9208,
+        "infra-oracles": 41.6534,
+        "launchpad-infra": 30.0561,
+        "unclassified": 63.1582
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:22:14.728763Z",
+      "shares": {
+        "ai-agents": 1.7313,
+        "memecoins": 16.0082,
+        "defi": 31.1031,
+        "liquid-staking": 3.715,
+        "depin": 3.4484,
+        "rwa-payments": 13.6483,
+        "gaming": 6.5902,
+        "prediction": 0.0,
+        "infra-oracles": 15.3775,
+        "launchpad-infra": 3.5635,
+        "unclassified": 4.8143
+      },
+      "scores": {
+        "ai-agents": 28.473,
+        "memecoins": 62.8761,
+        "defi": 61.9027,
+        "liquid-staking": 24.18,
+        "depin": 30.3095,
+        "rwa-payments": 34.0258,
+        "gaming": 49.1356,
+        "infra-oracles": 45.7534,
+        "launchpad-infra": 29.8093,
+        "unclassified": 44.0559
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:37:08.344895Z",
+      "shares": {
+        "ai-agents": 0.0107,
+        "memecoins": 51.0726,
+        "defi": 0.0,
+        "liquid-staking": 0.0,
+        "depin": 0.0,
+        "rwa-payments": 0.0,
+        "gaming": 0.0,
+        "prediction": 0.0,
+        "infra-oracles": 0.0,
+        "launchpad-infra": 0.0,
+        "unclassified": 48.9167
+      },
+      "scores": {
+        "ai-agents": 49.598,
+        "memecoins": 92.344,
+        "unclassified": 80.0944
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "partial"
+    },
+    {
+      "ts": "2026-12-11T11:39:43.777224Z",
+      "shares": {
+        "ai-agents": 1.5838,
+        "memecoins": 15.4193,
+        "defi": 30.785,
+        "liquid-staking": 3.6579,
+        "depin": 3.6218,
+        "rwa-payments": 13.5933,
+        "gaming": 6.4449,
+        "prediction": 0.0,
+        "infra-oracles": 14.8236,
+        "launchpad-infra": 3.4564,
+        "unclassified": 6.614
+      },
+      "scores": {
+        "ai-agents": 27.4654,
+        "memecoins": 62.4091,
+        "defi": 62.2618,
+        "liquid-staking": 24.031,
+        "depin": 30.3172,
+        "rwa-payments": 35.7149,
+        "gaming": 49.3946,
+        "infra-oracles": 41.3607,
+        "launchpad-infra": 17.8579,
+        "unclassified": 38.7194
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:44:23.209664Z",
+      "shares": {
+        "ai-agents": 1.6604,
+        "memecoins": 15.3218,
+        "defi": 30.4601,
+        "liquid-staking": 3.6185,
+        "depin": 3.3997,
+        "rwa-payments": 13.6136,
+        "gaming": 6.338,
+        "prediction": 0.0,
+        "infra-oracles": 14.7473,
+        "launchpad-infra": 3.4393,
+        "unclassified": 7.4013
+      },
+      "scores": {
+        "ai-agents": 27.9046,
+        "memecoins": 61.9337,
+        "defi": 61.9402,
+        "liquid-staking": 23.9169,
+        "depin": 31.8496,
+        "rwa-payments": 37.3329,
+        "gaming": 48.9423,
+        "infra-oracles": 41.6536,
+        "launchpad-infra": 29.9767,
+        "unclassified": 39.1643
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T11:50:27.018125Z",
+      "shares": {
+        "ai-agents": 1.6211,
+        "memecoins": 15.7283,
+        "defi": 30.5144,
+        "liquid-staking": 3.7107,
+        "depin": 3.4456,
+        "rwa-payments": 13.9711,
+        "gaming": 6.5248,
+        "prediction": 0.0,
+        "infra-oracles": 15.4066,
+        "launchpad-infra": 3.5603,
+        "unclassified": 5.5171
+      },
+      "scores": {
+        "ai-agents": 32.1823,
+        "memecoins": 62.373,
+        "defi": 62.0179,
+        "liquid-staking": 23.8878,
+        "depin": 37.3267,
+        "rwa-payments": 40.8946,
+        "gaming": 49.1114,
+        "infra-oracles": 44.6139,
+        "launchpad-infra": 29.9822,
+        "unclassified": 48.0779
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    },
+    {
+      "ts": "2026-12-11T14:06:04.766658Z",
+      "shares": {
+        "ai-agents": 1.6211,
+        "memecoins": 15.7283,
+        "defi": 30.5144,
+        "liquid-staking": 3.7107,
+        "depin": 3.4456,
+        "rwa-payments": 13.9711,
+        "gaming": 6.5248,
+        "prediction": 0.0,
+        "infra-oracles": 15.4066,
+        "launchpad-infra": 3.5603,
+        "unclassified": 5.5171
+      },
+      "scores": {
+        "ai-agents": 32.1823,
+        "memecoins": 62.373,
+        "defi": 62.0179,
+        "liquid-staking": 23.8878,
+        "depin": 37.3267,
+        "rwa-payments": 40.8946,
+        "gaming": 49.1114,
+        "infra-oracles": 44.6139,
+        "launchpad-infra": 29.9822,
+        "unclassified": 48.0779
+      },
+      "combined_volume_usd": 0.0,
+      "coverage": "full"
+    }
+  ]
+}
