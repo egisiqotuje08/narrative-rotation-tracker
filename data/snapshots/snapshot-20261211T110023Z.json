@@ -1,0 +1,1097 @@
+{
+  "generated_at": "2026-12-11T11:00:23.558175Z",
+  "mode": "offline",
+  "totals": {
+    "cg_tokens": 100,
+    "cg_volume_24h_usd": 1866931821.0,
+    "gt_pools": 116,
+    "gt_volume_h24_usd": 72209713.4846,
+    "combined_volume_usd": 1939141534.4846
+  },
+  "narratives": [
+    {
+      "id": "ai-agents",
+      "name": "AI Agents",
+      "rotation": true,
+      "cg_volume_usd": 25404377.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 25404377.0,
+      "volume_share_pct": 1.3101,
+      "cg_share_pct": 1.3608,
+      "momentum_24h": -1.8498,
+      "momentum_7d": 9.9824,
+      "breadth_pct": 0.0,
+      "inflow_ratio": null,
+      "token_count": 3,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "virtual-protocol",
+          "symbol": "virtual",
+          "name": "Virtuals Protocol",
+          "volume_24h_usd": 10313548.0,
+          "change_24h_pct": -2.4778,
+          "change_7d_pct": -18.7747
+        },
+        {
+          "id": "act-i-the-ai-prophecy",
+          "symbol": "act",
+          "name": "Act I The AI Prophecy",
+          "volume_24h_usd": 10223198.0,
+          "change_24h_pct": -0.433,
+          "change_7d_pct": 39.4566
+        },
+        {
+          "id": "zerebro",
+          "symbol": "zerebro",
+          "name": "Zerebro",
+          "volume_24h_usd": 4867631.0,
+          "change_24h_pct": -3.4951,
+          "change_7d_pct": 9.01
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 18.0504,
+      "components": {
+        "share": 4.9435,
+        "momentum": 45.3754,
+        "breadth": 0.0,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "memecoins",
+      "name": "Memecoins",
+      "rotation": true,
+      "cg_volume_usd": 223857450.0,
+      "gt_volume_usd": 34315309.4909,
+      "volume_usd": 258172759.4909,
+      "volume_share_pct": 13.3138,
+      "cg_share_pct": 11.9907,
+      "momentum_24h": 109.7807,
+      "momentum_7d": 30.5305,
+      "breadth_pct": 30.0,
+      "inflow_ratio": 0.5843,
+      "token_count": 10,
+      "pool_count": 90,
+      "top_tokens": [
+        {
+          "id": "official-trump",
+          "symbol": "trump",
+          "name": "Official Trump",
+          "volume_24h_usd": 54874334.0,
+          "change_24h_pct": -2.0176,
+          "change_7d_pct": -10.3753
+        },
+        {
+          "id": "fight-2",
+          "symbol": "fight",
+          "name": "FIGHT",
+          "volume_24h_usd": 46344310.0,
+          "change_24h_pct": 19.2861,
+          "change_7d_pct": 77.2818
+        },
+        {
+          "id": "pudgy-penguins",
+          "symbol": "pengu",
+          "name": "Pudgy Penguins",
+          "volume_24h_usd": 38608377.0,
+          "change_24h_pct": -3.5131,
+          "change_7d_pct": -17.3353
+        },
+        {
+          "id": "dogwifcoin",
+          "symbol": "wif",
+          "name": "dogwifhat",
+          "volume_24h_usd": 27359017.0,
+          "change_24h_pct": -2.1142,
+          "change_7d_pct": -15.9675
+        },
+        {
+          "id": "punch-2",
+          "symbol": "punch",
+          "name": "パンチ (Punch)",
+          "volume_24h_usd": 15346800.0,
+          "change_24h_pct": 883.8915,
+          "change_7d_pct": 336.0066
+        }
+      ],
+      "top_pools": [
+        {
+          "name": "Punch / SOL",
+          "dex_id": "pumpswap",
+          "volume_h24_usd": 7981433.9743,
+          "change_h24_pct": 934.788,
+          "reserve_usd": 480323.2887
+        },
+        {
+          "name": "MOONCAT / WBTC",
+          "dex_id": "pumpswap",
+          "volume_h24_usd": 4366609.548,
+          "change_h24_pct": 1056.225,
+          "reserve_usd": 68807.8897
+        },
+        {
+          "name": "TWO / SOL",
+          "dex_id": "pumpswap",
+          "volume_h24_usd": 2807193.6822,
+          "change_h24_pct": -70.83,
+          "reserve_usd": 62326.9708
+        },
+        {
+          "name": "BITPE / SOL",
+          "dex_id": "pumpswap",
+          "volume_h24_usd": 2660729.2527,
+          "change_h24_pct": 501.947,
+          "reserve_usd": 88710.1943
+        },
+        {
+          "name": "bob / SOL",
+          "dex_id": "pumpswap",
+          "volume_h24_usd": 2553932.4357,
+          "change_h24_pct": 348.859,
+          "reserve_usd": 22831.7912
+        }
+      ],
+      "rotation_score": 62.3485,
+      "components": {
+        "share": 50.2386,
+        "momentum": 100.0,
+        "breadth": 30.0,
+        "inflow": 58.4334
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
+      "rotation": true,
+      "cg_volume_usd": 423465624.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 423465624.0,
+      "volume_share_pct": 21.8378,
+      "cg_share_pct": 22.6824,
+      "momentum_24h": -1.0975,
+      "momentum_7d": 2.6873,
+      "breadth_pct": 10.0,
+      "inflow_ratio": null,
+      "token_count": 10,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "ethena",
+          "symbol": "ena",
+          "name": "Ethena",
+          "volume_24h_usd": 168567426.0,
+          "change_24h_pct": -3.9672,
+          "change_7d_pct": -2.6618
+        },
+        {
+          "id": "aave",
+          "symbol": "aave",
+          "name": "Aave",
+          "volume_24h_usd": 134327862.0,
+          "change_24h_pct": -4.2737,
+          "change_7d_pct": 0.0326
+        },
+        {
+          "id": "woo-network",
+          "symbol": "woo",
+          "name": "WOO",
+          "volume_24h_usd": 38104635.0,
+          "change_24h_pct": 27.0224,
+          "change_7d_pct": 69.7997
+        },
+        {
+          "id": "jupiter-exchange-solana",
+          "symbol": "jup",
+          "name": "Jupiter",
+          "volume_24h_usd": 36487404.0,
+          "change_24h_pct": -4.4276,
+          "change_7d_pct": -16.9587
+        },
+        {
+          "id": "raydium",
+          "symbol": "ray",
+          "name": "Raydium",
+          "volume_24h_usd": 11345197.0,
+          "change_24h_pct": -2.302,
+          "change_7d_pct": -8.1143
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 52.9624,
+      "components": {
+        "share": 82.4035,
+        "momentum": 47.2562,
+        "breadth": 10.0,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "liquid-staking",
+      "name": "Liquid Staking & Restaking",
+      "rotation": true,
+      "cg_volume_usd": 58456715.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 58456715.0,
+      "volume_share_pct": 3.0146,
+      "cg_share_pct": 3.1312,
+      "momentum_24h": -3.4199,
+      "momentum_7d": -17.6695,
+      "breadth_pct": 0.0,
+      "inflow_ratio": null,
+      "token_count": 5,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "jito-governance-token",
+          "symbol": "jto",
+          "name": "Jito",
+          "volume_24h_usd": 25550505.0,
+          "change_24h_pct": -4.3754,
+          "change_7d_pct": -25.5661
+        },
+        {
+          "id": "jito-staked-sol",
+          "symbol": "jitosol",
+          "name": "Jito Staked SOL",
+          "volume_24h_usd": 10410846.0,
+          "change_24h_pct": -3.9174,
+          "change_7d_pct": -14.265
+        },
+        {
+          "id": "solayer",
+          "symbol": "layer",
+          "name": "Solayer",
+          "volume_24h_usd": 8726790.0,
+          "change_24h_pct": -0.3298,
+          "change_7d_pct": -8.0469
+        },
+        {
+          "id": "bybit-staked-sol",
+          "symbol": "bbsol",
+          "name": "Bybit Staked SOL",
+          "volume_24h_usd": 7590540.0,
+          "change_24h_pct": -4.0491,
+          "change_7d_pct": -14.3012
+        },
+        {
+          "id": "lombard-staked-btc",
+          "symbol": "lbtc",
+          "name": "Lombard BTC",
+          "volume_24h_usd": 6178034.0,
+          "change_24h_pct": -2.2216,
+          "change_7d_pct": -8.4797
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 19.3134,
+      "components": {
+        "share": 11.3753,
+        "momentum": 41.4503,
+        "breadth": 0.0,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "depin",
+      "name": "DePIN",
+      "rotation": true,
+      "cg_volume_usd": 54164567.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 54164567.0,
+      "volume_share_pct": 2.7932,
+      "cg_share_pct": 2.9013,
+      "momentum_24h": 2.5024,
+      "momentum_7d": -4.6396,
+      "breadth_pct": 25.0,
+      "inflow_ratio": null,
+      "token_count": 4,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "grass",
+          "symbol": "grass",
+          "name": "Grass",
+          "volume_24h_usd": 22462646.0,
+          "change_24h_pct": 11.2097,
+          "change_7d_pct": -1.8061
+        },
+        {
+          "id": "render-token",
+          "symbol": "render",
+          "name": "Render",
+          "volume_24h_usd": 20594401.0,
+          "change_24h_pct": -2.3202,
+          "change_7d_pct": -10.5214
+        },
+        {
+          "id": "bless-2",
+          "symbol": "bless",
+          "name": "Bless",
+          "volume_24h_usd": 6595788.0,
+          "change_24h_pct": -9.3182,
+          "change_7d_pct": 13.2963
+        },
+        {
+          "id": "aethir",
+          "symbol": "ath",
+          "name": "Aethir",
+          "volume_24h_usd": 4511732.0,
+          "change_24h_pct": -1.555,
+          "change_7d_pct": -18.1198
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 30.0774,
+      "components": {
+        "share": 10.54,
+        "momentum": 56.256,
+        "breadth": 25.0,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "rwa-payments",
+      "name": "RWA & Tokenized Assets",
+      "rotation": true,
+      "cg_volume_usd": 222529051.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 222529051.0,
+      "volume_share_pct": 11.4756,
+      "cg_share_pct": 11.9195,
+      "momentum_24h": -1.7558,
+      "momentum_7d": -0.8331,
+      "breadth_pct": 13.3333,
+      "inflow_ratio": null,
+      "token_count": 15,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "pax-gold",
+          "symbol": "paxg",
+          "name": "PAX Gold",
+          "volume_24h_usd": 106428982.0,
+          "change_24h_pct": -1.4775,
+          "change_7d_pct": 2.3479
+        },
+        {
+          "id": "micron-technology-backpack-securities",
+          "symbol": "mu",
+          "name": "Micron Technology (Backpack Securities)",
+          "volume_24h_usd": 15842091.0,
+          "change_24h_pct": 0.5516,
+          "change_7d_pct": -0.3617
+        },
+        {
+          "id": "nvidia-xstock",
+          "symbol": "nvdax",
+          "name": "NVIDIA xStock",
+          "volume_24h_usd": 12337806.0,
+          "change_24h_pct": -4.7553,
+          "change_7d_pct": -12.0661
+        },
+        {
+          "id": "ishares-china-large-cap-etf-ondo-tokenized",
+          "symbol": "fxion",
+          "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+          "volume_24h_usd": 11751505.0,
+          "change_24h_pct": 0.0737,
+          "change_7d_pct": 1.1076
+        },
+        {
+          "id": "spacex-backpack-securities",
+          "symbol": "spcx",
+          "name": "SpaceX (Backpack Securities)",
+          "volume_24h_usd": 9945477.0,
+          "change_24h_pct": -0.5752,
+          "change_7d_pct": 1.5125
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 37.0655,
+      "components": {
+        "share": 43.3026,
+        "momentum": 45.6104,
+        "breadth": 13.3333,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "rotation": true,
+      "cg_volume_usd": 90645598.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 90645598.0,
+      "volume_share_pct": 4.6745,
+      "cg_share_pct": 4.8553,
+      "momentum_24h": 11.9439,
+      "momentum_7d": 35.2428,
+      "breadth_pct": 66.6667,
+      "inflow_ratio": null,
+      "token_count": 3,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "apecoin",
+          "symbol": "ape",
+          "name": "ApeCoin",
+          "volume_24h_usd": 51842176.0,
+          "change_24h_pct": 4.652,
+          "change_7d_pct": 4.7067
+        },
+        {
+          "id": "portal-2",
+          "symbol": "portal",
+          "name": "Portal",
+          "volume_24h_usd": 30829059.0,
+          "change_24h_pct": 27.5839,
+          "change_7d_pct": 99.1552
+        },
+        {
+          "id": "gala",
+          "symbol": "gala",
+          "name": "GALA",
+          "volume_24h_usd": 7974363.0,
+          "change_24h_pct": -1.1149,
+          "change_7d_pct": -13.3253
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 51.1352,
+      "components": {
+        "share": 17.639,
+        "momentum": 79.8598,
+        "breadth": 66.6667,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "prediction",
+      "name": "Prediction Markets",
+      "rotation": true,
+      "cg_volume_usd": 0.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 0.0,
+      "volume_share_pct": 0.0,
+      "cg_share_pct": 0.0,
+      "momentum_24h": null,
+      "momentum_7d": null,
+      "breadth_pct": null,
+      "inflow_ratio": null,
+      "token_count": 0,
+      "pool_count": 0,
+      "top_tokens": [],
+      "top_pools": [],
+      "rotation_score": null,
+      "components": {
+        "share": null,
+        "momentum": null,
+        "breadth": null,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": null
+    },
+    {
+      "id": "infra-oracles",
+      "name": "Infrastructure & Oracles",
+      "rotation": true,
+      "cg_volume_usd": 235205078.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 235205078.0,
+      "volume_share_pct": 12.1293,
+      "cg_share_pct": 12.5985,
+      "momentum_24h": -2.9106,
+      "momentum_7d": -14.3579,
+      "breadth_pct": 28.5714,
+      "inflow_ratio": null,
+      "token_count": 7,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "chainlink",
+          "symbol": "link",
+          "name": "Chainlink",
+          "volume_24h_usd": 194830687.0,
+          "change_24h_pct": -3.334,
+          "change_7d_pct": -15.8327
+        },
+        {
+          "id": "pyth-network",
+          "symbol": "pyth",
+          "name": "Pyth Network",
+          "volume_24h_usd": 12225033.0,
+          "change_24h_pct": -3.0599,
+          "change_7d_pct": -8.6078
+        },
+        {
+          "id": "rif-token",
+          "symbol": "rif",
+          "name": "Rootstock Infrastructure Framework",
+          "volume_24h_usd": 7449183.0,
+          "change_24h_pct": -0.9532,
+          "change_7d_pct": 11.3657
+        },
+        {
+          "id": "wormhole",
+          "symbol": "w",
+          "name": "Wormhole",
+          "volume_24h_usd": 6243830.0,
+          "change_24h_pct": -0.1111,
+          "change_7d_pct": -18.016
+        },
+        {
+          "id": "soon-2",
+          "symbol": "soon",
+          "name": "SOON",
+          "volume_24h_usd": 5507589.0,
+          "change_24h_pct": 5.7533,
+          "change_7d_pct": -1.7633
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 40.6477,
+      "components": {
+        "share": 45.7693,
+        "momentum": 42.7235,
+        "breadth": 28.5714,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "launchpad-infra",
+      "name": "Launchpad Infrastructure",
+      "rotation": true,
+      "cg_volume_usd": 57204826.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 57204826.0,
+      "volume_share_pct": 2.95,
+      "cg_share_pct": 3.0641,
+      "momentum_24h": -4.2605,
+      "momentum_7d": -8.1681,
+      "breadth_pct": 0.0,
+      "inflow_ratio": null,
+      "token_count": 2,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "pump-fun",
+          "symbol": "pump",
+          "name": "Pump.fun",
+          "volume_24h_usd": 51290018.0,
+          "change_24h_pct": -4.5993,
+          "change_7d_pct": -7.9245
+        },
+        {
+          "id": "bio-protocol",
+          "symbol": "bio",
+          "name": "Bio Protocol",
+          "volume_24h_usd": 5914808.0,
+          "change_24h_pct": -1.3221,
+          "change_7d_pct": -10.2804
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": 18.4714,
+      "components": {
+        "share": 11.1317,
+        "momentum": 39.3488,
+        "breadth": 0.0,
+        "inflow": null
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    },
+    {
+      "id": "stablecoins",
+      "name": "Stablecoins",
+      "rotation": false,
+      "cg_volume_usd": 55648166499.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 55648166499.0,
+      "volume_share_pct": null,
+      "cg_share_pct": 91.1809,
+      "momentum_24h": -0.0165,
+      "momentum_7d": 0.0752,
+      "breadth_pct": 22.2222,
+      "inflow_ratio": null,
+      "token_count": 9,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "tether",
+          "symbol": "usdt",
+          "name": "Tether",
+          "volume_24h_usd": 41712922551.0,
+          "change_24h_pct": -0.018,
+          "change_7d_pct": 0.081
+        },
+        {
+          "id": "usd-coin",
+          "symbol": "usdc",
+          "name": "USDC",
+          "volume_24h_usd": 12575588147.0,
+          "change_24h_pct": -0.012,
+          "change_7d_pct": 0.0613
+        },
+        {
+          "id": "usd1-wlfi",
+          "symbol": "usd1",
+          "name": "USD1",
+          "volume_24h_usd": 512416386.0,
+          "change_24h_pct": -0.0048,
+          "change_7d_pct": 0.05
+        },
+        {
+          "id": "usds",
+          "symbol": "usds",
+          "name": "USDS",
+          "volume_24h_usd": 319681738.0,
+          "change_24h_pct": 0.0034,
+          "change_7d_pct": -0.0232
+        },
+        {
+          "id": "global-dollar",
+          "symbol": "usdg",
+          "name": "Global Dollar",
+          "volume_24h_usd": 293227320.0,
+          "change_24h_pct": -0.0037,
+          "change_7d_pct": 0.0143
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": null,
+      "components": {
+        "share": null,
+        "momentum": null,
+        "breadth": null,
+        "inflow": null
+      },
+      "delta_share_pp": null,
+      "delta_score": null
+    },
+    {
+      "id": "base-assets",
+      "name": "Base & Wrapped Assets",
+      "rotation": false,
+      "cg_volume_usd": 3515376461.0,
+      "gt_volume_usd": 0.0,
+      "volume_usd": 3515376461.0,
+      "volume_share_pct": null,
+      "cg_share_pct": 5.76,
+      "momentum_24h": -3.3803,
+      "momentum_7d": -11.2823,
+      "breadth_pct": 16.6667,
+      "inflow_ratio": null,
+      "token_count": 6,
+      "pool_count": 0,
+      "top_tokens": [
+        {
+          "id": "solana",
+          "symbol": "sol",
+          "name": "Solana",
+          "volume_24h_usd": 2471221838.0,
+          "change_24h_pct": -4.0154,
+          "change_7d_pct": -14.4146
+        },
+        {
+          "id": "coinbase-wrapped-btc",
+          "symbol": "cbbtc",
+          "name": "Coinbase Wrapped BTC",
+          "volume_24h_usd": 398367505.0,
+          "change_24h_pct": -2.1742,
+          "change_7d_pct": -8.2638
+        },
+        {
+          "id": "wrapped-solana",
+          "symbol": "wsol",
+          "name": "Wrapped SOL",
+          "volume_24h_usd": 242214375.0,
+          "change_24h_pct": -3.9624,
+          "change_7d_pct": -14.3212
+        },
+        {
+          "id": "starknet",
+          "symbol": "strk",
+          "name": "Starknet",
+          "volume_24h_usd": 180276513.0,
+          "change_24h_pct": 3.1029,
+          "change_7d_pct": 29.6968
+        },
+        {
+          "id": "wrapped-bitcoin",
+          "symbol": "wbtc",
+          "name": "Wrapped Bitcoin",
+          "volume_24h_usd": 165619971.0,
+          "change_24h_pct": -2.1233,
+          "change_7d_pct": -8.5237
+        }
+      ],
+      "top_pools": [],
+      "rotation_score": null,
+      "components": {
+        "share": null,
+        "momentum": null,
+        "breadth": null,
+        "inflow": null
+      },
+      "delta_share_pp": null,
+      "delta_score": null
+    },
+    {
+      "id": "unclassified",
+      "name": "Unclassified Long Tail",
+      "rotation": true,
+      "cg_volume_usd": 475998535.0,
+      "gt_volume_usd": 37894403.9937,
+      "volume_usd": 513892938.9937,
+      "volume_share_pct": 26.5011,
+      "cg_share_pct": 25.4963,
+      "momentum_24h": -2.422,
+      "momentum_7d": -5.942,
+      "breadth_pct": 26.9231,
+      "inflow_ratio": 0.5002,
+      "token_count": 26,
+      "pool_count": 26,
+      "top_tokens": [
+        {
+          "id": "sofiusd",
+          "symbol": "sofid",
+          "name": "SoFiUSD",
+          "volume_24h_usd": 92551872.0,
+          "change_24h_pct": -0.0127,
+          "change_7d_pct": 0.0247
+        },
+        {
+          "id": "societe-generale-forge-eurcv",
+          "symbol": "eurcv",
+          "name": "EUR CoinVertible",
+          "volume_24h_usd": 37500512.0,
+          "change_24h_pct": -0.3142,
+          "change_7d_pct": 0.2604
+        },
+        {
+          "id": "wrapped-btc-wormhole",
+          "symbol": "wbtc",
+          "name": "Wrapped BTC (Wormhole)",
+          "volume_24h_usd": 35322744.0,
+          "change_24h_pct": -2.2345,
+          "change_7d_pct": -8.4713
+        },
+        {
+          "id": "world-liberty-financial",
+          "symbol": "wlfi",
+          "name": "World Liberty Financial",
+          "volume_24h_usd": 31015767.0,
+          "change_24h_pct": -9.704,
+          "change_7d_pct": -37.8004
+        },
+        {
+          "id": "pancakeswap-token",
+          "symbol": "cake",
+          "name": "PancakeSwap",
+          "volume_24h_usd": 29886441.0,
+          "change_24h_pct": -0.1871,
+          "change_7d_pct": -4.505
+        }
+      ],
+      "top_pools": [
+        {
+          "name": "ZEC / SOL",
+          "dex_id": "orca",
+          "volume_h24_usd": 6930795.413,
+          "change_h24_pct": -6.671,
+          "reserve_usd": 2774087.1498
+        },
+        {
+          "name": "ZEC / USDC",
+          "dex_id": "orca",
+          "volume_h24_usd": 5902102.0402,
+          "change_h24_pct": -7.391,
+          "reserve_usd": 3045513.3342
+        },
+        {
+          "name": "WETH / SOL",
+          "dex_id": "orca",
+          "volume_h24_usd": 5655539.8884,
+          "change_h24_pct": -0.438,
+          "reserve_usd": 3480775.8719
+        },
+        {
+          "name": "SPCX / USDC",
+          "dex_id": "raydium-clmm",
+          "volume_h24_usd": 4351772.0589,
+          "change_h24_pct": 0.165,
+          "reserve_usd": 2669032.2466
+        },
+        {
+          "name": "CASH / USDC",
+          "dex_id": "orca",
+          "volume_h24_usd": 3610049.6979,
+          "change_h24_pct": 0.042,
+          "reserve_usd": 2673890.9721
+        }
+      ],
+      "rotation_score": 61.0706,
+      "components": {
+        "share": 100.0,
+        "momentum": 43.945,
+        "breadth": 26.9231,
+        "inflow": 50.0164
+      },
+      "delta_share_pp": 0.0,
+      "delta_score": 0.0
+    }
+  ],
+  "launch_velocity": [
+    {
+      "dex_id": "pump-fun",
+      "name": "Pump.fun",
+      "kind": "memecoin-launchpad",
+      "new_pools": 49,
+      "share_pct": 87.5,
+      "trending_pools": 0
+    },
+    {
+      "dex_id": "pumpswap",
+      "name": "PumpSwap",
+      "kind": "memecoin-launchpad",
+      "new_pools": 4,
+      "share_pct": 7.1429,
+      "trending_pools": 37
+    },
+    {
+      "dex_id": "meteora-damm-v2",
+      "name": "Meteora DAMM v2",
+      "kind": "amm",
+      "new_pools": 2,
+      "share_pct": 3.5714,
+      "trending_pools": 0
+    },
+    {
+      "dex_id": "meteora-dbc",
+      "name": "Meteora DBC",
+      "kind": "amm",
+      "new_pools": 1,
+      "share_pct": 1.7857,
+      "trending_pools": 0
+    },
+    {
+      "dex_id": "meteora",
+      "name": "Meteora",
+      "kind": "amm",
+      "new_pools": 0,
+      "share_pct": 0.0,
+      "trending_pools": 4
+    },
+    {
+      "dex_id": "orca",
+      "name": "Orca",
+      "kind": "amm",
+      "new_pools": 0,
+      "share_pct": 0.0,
+      "trending_pools": 6
+    },
+    {
+      "dex_id": "raydium",
+      "name": "Raydium",
+      "kind": "amm",
+      "new_pools": 0,
+      "share_pct": 0.0,
+      "trending_pools": 10
+    },
+    {
+      "dex_id": "raydium-clmm",
+      "name": "Raydium CLMM",
+      "kind": "amm",
+      "new_pools": 0,
+      "share_pct": 0.0,
+      "trending_pools": 3
+    }
+  ],
+  "category_context": [
+    {
+      "id": "solana-meme-coins",
+      "name": "Solana Meme",
+      "market_cap_usd": 1628034214.1522,
+      "volume_24h_usd": 232514831.3718,
+      "change_24h_pct": -1.6752
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI Agents",
+      "market_cap_usd": 2379777771.172,
+      "volume_24h_usd": 232791822.6111,
+      "change_24h_pct": -7.2914
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence (AI)",
+      "market_cap_usd": 14904486780.7494,
+      "volume_24h_usd": 1191419009.1102,
+      "change_24h_pct": -2.5729
+    },
+    {
+      "id": "depin",
+      "name": "DePIN",
+      "market_cap_usd": 6302059907.1648,
+      "volume_24h_usd": 303971278.7177,
+      "change_24h_pct": -1.2773
+    },
+    {
+      "id": "real-world-assets-rwa",
+      "name": "Real World Assets (RWA)",
+      "market_cap_usd": 67524800829.3235,
+      "volume_24h_usd": 3210691144.3762,
+      "change_24h_pct": 70.1355
+    },
+    {
+      "id": "prediction-markets",
+      "name": "Prediction Markets",
+      "market_cap_usd": 1443712851.9126,
+      "volume_24h_usd": 29031529.5688,
+      "change_24h_pct": 17.8686
+    },
+    {
+      "id": "liquid-staking",
+      "name": "Liquid Staking",
+      "market_cap_usd": 872602693.5054,
+      "volume_24h_usd": 205074844.4159,
+      "change_24h_pct": -1.5861
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming (GameFi)",
+      "market_cap_usd": 2481267803.515,
+      "volume_24h_usd": 355164522.5689,
+      "change_24h_pct": 0.0728
+    },
+    {
+      "id": "launchpad",
+      "name": "Launchpad",
+      "market_cap_usd": 2987614837.6049,
+      "volume_24h_usd": 245620915.4994,
+      "change_24h_pct": -2.9333
+    },
+    {
+      "id": "decentralized-finance-defi",
+      "name": "Decentralized Finance (DeFi)",
+      "market_cap_usd": 48861271314.2241,
+      "volume_24h_usd": 3343411839.6449,
+      "change_24h_pct": 0.1952
+    }
+  ],
+  "citations": [
+    {
+      "name": "cg_markets_solana.json",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=volume_desc&per_page=100&page=1&price_change_percentage=24h,7d",
+      "fetched_at": "2026-12-11T11:00:23.528893Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 100,
+      "note": "ok"
+    },
+    {
+      "name": "cg_categories.json",
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "fetched_at": "2026-12-11T11:00:23.539990Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 785,
+      "note": "ok"
+    },
+    {
+      "name": "cg_global.json",
+      "url": "https://api.coingecko.com/api/v3/global",
+      "fetched_at": "2026-12-11T11:00:23.540400Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 1,
+      "note": "ok"
+    },
+    {
+      "name": "gt_trending_p1.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1",
+      "fetched_at": "2026-12-11T11:00:23.543482Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    },
+    {
+      "name": "gt_trending_p2.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=2",
+      "fetched_at": "2026-12-11T11:00:23.546458Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    },
+    {
+      "name": "gt_trending_p3.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=3",
+      "fetched_at": "2026-12-11T11:00:23.548961Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    },
+    {
+      "name": "gt_new_p1.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "fetched_at": "2026-12-11T11:00:23.552271Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    },
+    {
+      "name": "gt_new_p2.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=2",
+      "fetched_at": "2026-12-11T11:00:23.555350Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    },
+    {
+      "name": "gt_new_p3.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=3",
+      "fetched_at": "2026-12-11T11:00:23.558157Z",
+      "http_status": null,
+      "mode": "offline",
+      "records": 20,
+      "note": "ok"
+    }
+  ],
+  "method_notes": [
+    "CG volume totals include only narratives marked rotation=True; cg_share_pct uses total CG volume across all supplied tokens, including excluded and unclassified tokens.",
+    "Narrative volume_share_pct is narrative volume divided by combined rotation-eligible CG volume plus all deduplicated GT pool volume; it is zero when that denominator is zero.",
+    "CG and GT momentum_24h are volume-weighted means of available 24-hour percentage changes; momentum_7d is the CG-only volume-weighted mean.",
+    "Breadth is the percentage of classified CG tokens with available 24-hour change that are positive; inflow_ratio is GT buys divided by buys plus sells.",
+    "Share score is 100 times narrative volume share divided by the largest rotation narrative share; momentum maps -20% to 0 and +20% to 100 with values clamped.",
+    "Breadth and inflow scores are breadth_pct and inflow_ratio times 100; component weights are 0.35, 0.30, 0.20, and 0.15, renormalized over available components.",
+    "Launch-velocity share_pct is each DEX's share of deduplicated new pools; duplicate addresses use the trending record in preference to the new record.",
+    "CG universe is the top-100 by volume, not all Solana tokens; the keyless GT sample contains trending and new pools only.",
+    "Keyword classification is conservative, so unclassified assets may be omitted from narrative totals.",
+    "Combined volume and volume shares mix CG-reported volume with onchain pool volume from different venues; they are an activity proxy, not a market-share claim."
+  ]
+}
