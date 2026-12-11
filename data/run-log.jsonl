@@ -1,0 +1,9 @@
+{"ts": "2026-12-11T10:58:53.881058Z", "mode": "offline", "cg_tokens": 0, "gt_pools": 0, "top_narrative": "memecoins", "top_score": 62.3485, "snapshot": "snapshot-20261211T105853Z.json"}
+{"ts": "2026-12-11T11:00:23.558175Z", "mode": "offline", "cg_tokens": 100, "gt_pools": 116, "top_narrative": "memecoins", "top_score": 62.3485, "snapshot": "snapshot-20261211T110023Z.json"}
+{"ts": "2026-12-11T11:08:13.505007Z", "mode": "live", "cg_tokens": 100, "gt_pools": 117, "top_narrative": "unclassified", "top_score": 63.1582, "snapshot": "snapshot-20261211T110813Z.json"}
+{"ts": "2026-12-11T11:22:14.728763Z", "mode": "live", "cg_tokens": 100, "gt_pools": 102, "top_narrative": "memecoins", "top_score": 62.8761, "snapshot": "snapshot-20261211T112214Z.json"}
+{"ts": "2026-12-11T11:37:08.344895Z", "mode": "live", "cg_tokens": 0, "gt_pools": 106, "top_narrative": "memecoins", "top_score": 92.344, "snapshot": "snapshot-20261211T113708Z.json"}
+{"ts": "2026-12-11T11:39:43.777224Z", "mode": "live", "cg_tokens": 100, "gt_pools": 111, "top_narrative": "memecoins", "top_score": 62.4091, "snapshot": "snapshot-20261211T113943Z.json"}
+{"ts": "2026-12-11T11:44:23.209664Z", "mode": "live", "cg_tokens": 100, "gt_pools": 110, "top_narrative": "defi", "top_score": 61.9402, "snapshot": "snapshot-20261211T114423Z.json"}
+{"ts": "2026-12-11T11:50:27.018125Z", "mode": "live", "cg_tokens": 100, "gt_pools": 120, "top_narrative": "memecoins", "top_score": 62.373, "snapshot": "snapshot-20261211T115027Z.json"}
+{"ts": "2026-12-11T14:06:04.766658Z", "mode": "offline", "cg_tokens": 100, "gt_pools": 120, "top_narrative": "memecoins", "top_score": 62.373, "snapshot": "snapshot-20261211T140604Z.json"}
