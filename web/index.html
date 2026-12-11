@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative Rotation Tracker — Solana</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Narrative Rotation Tracker</h1>
+      <p>Where Solana activity is rotating — measured from CoinGecko + onchain pool data</p>
+    </div>
+    <div class="status-block" aria-label="Dashboard status">
+      <span id="live-dot" aria-label="Status indicator"></span>
+      <span id="generated-at">Loading data…</span>
+      <span id="mode-badge">—</span>
+    </div>
+  </header>
+
+  <section class="headline-card" aria-label="Dashboard summary">
+    <p id="headline">Loading the latest Solana narrative activity…</p>
+    <div id="totals-row" aria-label="Summary statistics"></div>
+  </section>
+<section class="share-card" id="share-snapshot">
+  <div class="share-head"><h2>Share this snapshot</h2><button id="share-copy" type="button">Copy summary</button></div>
+  <pre id="share-text" class="share-text">Loading…</pre>
+  <p class="share-note">Plain-text summary with sources — paste into X, Telegram, or a newsletter.</p>
+</section>
+
+  <main class="grid">
+    <section class="card" id="share-card">
+      <h2>Activity share by narrative</h2>
+      <div class="share-wrap">
+        <svg id="share-ring" viewBox="0 0 200 200" role="img" aria-label="Activity share by narrative chart"></svg>
+        <ul id="share-legend" aria-label="Activity share legend"></ul>
+      </div>
+    </section>
+
+    <section class="card" id="ranked-card">
+      <h2>Rotation ranking</h2>
+      <div id="ranked-table-wrap">
+        <div class="table-scroll">
+          <table id="ranked-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Narrative</th>
+                <th>Score</th>
+                <th>Share</th>
+                <th>Mom 24h</th>
+                <th>Mom 7d</th>
+                <th>Breadth</th>
+                <th>Inflow</th>
+                <th>Δshare</th>
+              </tr>
+            </thead>
+            <tbody id="ranked-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="note">Score = 35% share · 30% momentum · 20% breadth · 15% inflow. Click a row for detail.</p>
+    </section>
+
+    <section class="card" id="series-card">
+      <h2>Share rotation over time</h2>
+      <svg id="series-chart" viewBox="0 0 640 240" role="img" aria-label="Narrative share rotation over time chart"></svg>
+      <p id="series-note"></p>
+      <ul id="series-legend" aria-label="Time series legend"></ul>
+    </section>
+
+    <section class="card" id="launch-card">
+      <h2>Launch velocity</h2>
+      <div id="launch-bars"></div>
+    </section>
+
+    <section class="card" id="findings-card">
+      <h2>Findings</h2>
+      <ol id="findings-list"></ol>
+    </section>
+
+    <section class="card" id="category-card">
+      <h2>Category context (CoinGecko, global)</h2>
+      <p class="note">Global categories across all chains — macro context only, not Solana-only.</p>
+      <div id="category-table-wrap">
+        <div class="table-scroll">
+          <table id="category-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Market cap</th>
+                <th>Volume 24h</th>
+                <th>Change 24h</th>
+              </tr>
+            </thead>
+            <tbody id="category-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="method-card">
+      <h2>Method &amp; limits</h2>
+      <ul id="method-list"></ul>
+      <h3>Sources</h3>
+      <div id="sources-table-wrap">
+        <div class="table-scroll">
+          <table id="sources-table">
+            <thead>
+              <tr>
+                <th>Source</th>
+                <th>Records</th>
+                <th>Fetched</th>
+                <th>Mode</th>
+                <th>URL</th>
+              </tr>
+            </thead>
+            <tbody id="sources-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="detail-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button id="modal-close" type="button" aria-label="Close detail dialog">×</button>
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="error-banner" role="alert" hidden></div>
+
+  <footer>
+    <p>Data: CoinGecko API + GeckoTerminal (CoinGecko onchain)</p>
+    <p>Built for the Superteam Earn Long Tail hackathon — Analytics, Data &amp; Media track.</p>
+    <p><a href="../data/report-latest.md">Read the latest report</a></p>
+  </footer>
+</body>
+</html>
