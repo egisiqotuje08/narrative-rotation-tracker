@@ -1,0 +1,96 @@
+{
+  "fetched_at": "2026-12-11T11:50:27.018125Z",
+  "mode": "live",
+  "sources": [
+    {
+      "name": "cg_markets_solana.json",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=volume_desc&per_page=100&page=1&price_change_percentage=24h,7d",
+      "fetched_at": "2026-12-11T11:49:45.744995Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 100,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "cg_categories.json",
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "fetched_at": "2026-12-11T11:49:50.332879Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 785,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "cg_global.json",
+      "url": "https://api.coingecko.com/api/v3/global",
+      "fetched_at": "2026-12-11T11:49:56.558442Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 1,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_trending_p1.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1",
+      "fetched_at": "2026-12-11T11:50:02.174854Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_trending_p2.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=2",
+      "fetched_at": "2026-12-11T11:50:07.176980Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_trending_p3.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=3",
+      "fetched_at": "2026-12-11T11:50:12.209220Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_new_p1.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "fetched_at": "2026-12-11T11:50:16.919836Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_new_p2.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=2",
+      "fetched_at": "2026-12-11T11:50:22.194793Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    },
+    {
+      "name": "gt_new_p3.json",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=3",
+      "fetched_at": "2026-12-11T11:50:27.018092Z",
+      "http_status": 200,
+      "mode": "live",
+      "records": 20,
+      "note": "ok",
+      "attempts": 1
+    }
+  ]
+}
